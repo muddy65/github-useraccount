@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub User Finder</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #8A2BE2; /* blueviolet */
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif; /* Added font for pro look */
+        }
+
+        .container {
+            width: 400px;
+            background-color: #f0f8ff; /* aliceblue */
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px; /* Adds space between elements */
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            color: #333;
+            margin: 0 0 10px 0;
+        }
+
+        input {
+            width: 80%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 2px solid #ddd;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input:focus {
+            border-color: #8A2BE2;
+        }
+
+        button {
+            /* FIXED: Syntax error removed */
+            transition: transform 0.1s ease, background-color 0.3s;
+            font-weight: bold;
+            background-color: #C2ED55;
+            border: none;
+            border-radius: 8px;
+            padding: 10px 20px;
+            font-size: 1rem;
+            cursor: pointer;
+            width: auto; /* Let button grow with text */
+        }
+
+        button:active {
+            transform: scale(0.95); /* Scale down is standard for click */
+        }
+
+        button:hover {
+            background-color: #b0d845;
+        }
+
+        img {
+            border-radius: 50%; /* Circle profile pic */
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border: 4px solid #fff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            
+            /* FIXED: Hide initially to remove "Original Image" text */
+            display: none; 
+            margin-top: 10px;
+        }
+
+        #userinfo {
+            font-size: 1.2rem;
+            margin: 5px 0;
+        }
+
+        #bioData {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>GitHub Search</h1>
+        
+        <!-- FIXED: Removed invalid 'src' attribute -->
+        <input type="text" id="username" placeholder="Enter username...">
+        
+        <!-- Image is hidden via CSS by default -->
+        <img id="myImage" alt="User Profile">
+        
+        <p id="userinfo"></p>
+        <p id="bioData"></p>
+        
+        <button id="confirm">Search</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
